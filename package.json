@@ -1,0 +1,5 @@
+{"name":"perf-review","private":true,"type":"module",
+"scripts":{"setup":"npm i && npm i --prefix server && npm i --prefix client && node scripts/py.mjs setup",
+"dev":"concurrently -k -n ml,api,web \"node scripts/py.mjs run\" \"npm start --prefix server\" \"npm run dev --prefix client\"",
+"test":"node test/e2e.mjs","graph":"graphify update ."},
+"devDependencies":{"concurrently":"^9.1.0"}}
